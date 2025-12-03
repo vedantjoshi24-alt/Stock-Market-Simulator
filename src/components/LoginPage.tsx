@@ -76,7 +76,7 @@ export function LoginPage({ onBack, isAdminMode = false }: LoginPageProps) {
                   <Input
                     id="email"
                     type="email"
-                    placeholder="admin@market.com"
+                    placeholder="xyz@abc.com"
                     value={loginEmail}
                     onChange={(e) => setLoginEmail(e.target.value)}
                     required
@@ -95,7 +95,7 @@ export function LoginPage({ onBack, isAdminMode = false }: LoginPageProps) {
                 </div>
                 {error && <p className="text-sm text-red-600">{error}</p>}
                 <Button type="submit" className="w-full">Login as Admin</Button>
-                <p className="text-xs text-gray-500 text-center">Default: admin@market.com / admin123</p>
+                <p className="text-xs text-gray-500 text-center">Default: xyz@abc.com / abc123</p>
               </form>
             ) : (
               <Tabs defaultValue="login">
